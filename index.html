@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Index.html</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Student Digital Portfolio</title>
+
+  <style>
+
+    /* General Styles */
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      margin: 0;
+
+      background: #fdfdfd;
+
+      color: #333;
+
+    }
+
+    /* Header */
+
+    header {
+
+      background: linear-gradient(45deg, #6a11cb, #ff5f6d);
+
+      color: white;
+
+      padding: 20px;
+
+      text-align: center;
+
+    }
+
+    header h1 {
+
+      font-size: 2.5rem;
+
+      background: linear-gradient(90deg, #ff5f6d, #ffc371);
+
+      -webkit-background-clip: text;
+
+      -webkit-text-fill-color: transparent;
+
+    }
+
+    header nav a {
+
+      color: white;
+
+      margin: 0 15px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    header nav a:hover {
+
+      text-decoration: underline;
+
+    }
+
+    /* Section Styles */
+
+    section {
+
+      padding: 40px;
+
+      max-width: 900px;
+
+      margin: auto;
+
+    }
+
+    h2 {
+
+      font-size: 2rem;
+
+      text-align: center;
+
+      margin-bottom: 20px;
+
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+
+      -webkit-background-clip: text;
+
+      -webkit-text-fill-color: transparent;
+
+    }
+
+    h3 {
+
+      font-size: 1.3rem;
+
+      background: linear-gradient(90deg, #ff7eb3, #ff758c);
+
+      -webkit-background-clip: text;
+
+      -webkit-text-fill-color: transparent;
+
+    }
+
+    /* Project Cards */
+
+    .project-card {
+
+      background: white;
+
+      border-radius: 12px;
+
+      padding: 15px;
+
+      margin: 15px 0;
+
+      box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+
+      transition: transform 0.3s;
+
+    }
+
+    .project-card:hover {
+
+      transform: scale(1.05);
+
+    }
+
+    .project-card.web { border-left: 6px solid #2575fc; }
+
+    .project-card.app { border-left: 6px solid #ff9800; }
+
+    .project-card.portfolio { border-left: 6px solid #6a11cb; }
+
+    .project-card.game { border-left: 6px solid #4caf50; }
+
+    /* Skills Section */
+
+    .skills-container {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+
+      gap: 15px;
+
+    }
+
+    .skill {
+
+      background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+
+      padding: 12px;
+
+      border-radius: 8px;
+
+      text-align: center;
+
+      font-weight: bold;
+
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+      transition: transform 0.3s;
+
+    }
+
+    .skill:hover {
+
+      transform: translateY(-5px);
+
+    }
+
+    /* Contact Form */
+
+    form {
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 12px;
+
+    }
+
+    form input, form textarea {
+
+      padding: 12px;
+
+      border-radius: 5px;
+
+      border: 1px solid #ccc;
+
+    }
+
+    form button {
+
+      background: #6a11cb;
+
+      color: white;
+
+      border: none;
+
+      padding: 12px;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+    }
+
+    form button:hover {
+
+      background: #ff5f6d;
+
+    }
+
+    /* Footer */
+
+    footer {
+
+      background: #333;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 15px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Header Section -->
+
+  <header>
+
+    <h1>My Digital Portfolio</h1>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#education">Education</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <!-- About Section -->
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>Hello! I'm <strong>Habeeba Safeen</strong>, a Computer Science student at 
+
+    <em>Islamiah Women’s Arts and Science College</em>. 
+
+    I completed my schooling at <em>Nusrathul Islam Girls Higher Secondary School</em>. 
+
+    I’m passionate about technology, coding, and creative design. My goal is to become a skilled software developer 
+
+    and contribute to innovative projects that solve real-world problems.</p>
+
+  </section>
+
+  <!-- Education Section -->
+
+  <section id="education">
+
+    <h2>Education</h2>
+
+    <ul>
+
+      <li><b>B.Sc. Computer Science</b> – Islamiah Women’s Arts and Science College (Present)</li>
+
+      <li><b>Higher Secondary</b> – Nusrathul Islam Girls Higher Secondary School</li>
+
+      <li><b>SSLC</b> – Nusrathul Islam Girls Higher Secondary School</li>
+
+    </ul>
+
+  </section>
+
+  <!-- Projects Section -->
+
+  <section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-card web">
+
+      <h3>Student Registration Form</h3>
+
+      <p>A simple and functional student registration form created with HTML, CSS, and basic validation using JavaScript.</p>
+
+    </div>
+
+    <div class="project-card app">
+
+      <h3>Timetable Design</h3>
+
+      <p>Designed a neat and colorful timetable layout using HTML tables and CSS for styling.</p>
+
+    </div>
+
+    <div class="project-card portfolio">
+
+      <h3>Digital Portfolio Website</h3>
+
+      <p>A responsive portfolio website showcasing my education, projects, and skills. Built using HTML, CSS, and JavaScript.</p>
+
+    </div>
+
+    <div class="project-card game">
+
+      <h3>Mini Quiz Game</h3>
+
+      <p>Developed a fun multiple-choice quiz game using JavaScript, where users can test their knowledge interactively.</p>
+
+    </div>
+
+  </section>
+
+  <!-- Skills Section -->
+
+  <section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill">HTML ★★★★★</div>
+
+      <div class="skill">CSS ★★★★☆</div>
+
+      <div class="skill">JavaScript ★★★☆☆</div>
+
+      <div class="skill">Python ★★★★☆</div>
+
+      <div class="skill">C Programming ★★★☆☆</div>
+
+      <div class="skill">Problem Solving ★★★★☆</div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form onsubmit="return validateForm()">
+
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <input type="email" id="email" placeholder="Your Email" required>
+
+      <textarea id="message" placeholder="Your Message" rows="4"></textarea>
+
+      <button type="submit">Send</button>
+
+    </form>
+
+  </section>
+
+  <footer>
+
+    <p>© 2025 Habeeba Safeen | All Rights Reserved</p>
+
+  </footer>
+
+  <script>
+
+    // Simple Form Validation
+
+    function validateForm() {
+
+      let name = document.getElementById("name").value.trim();
+
+      let email = document.getElementById("email").value.trim();
+
+      let message = document.getElementById("message").value.trim();
+
+      if (name === "" || email === "" || message === "") {
+
+        alert("Please fill out all fields before submitting.");
+
+        return false;
+
+      }
+
+      alert("Thank you! Your message has been sent.");
+
+      return true;
+
+    }
+
+  </script>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
